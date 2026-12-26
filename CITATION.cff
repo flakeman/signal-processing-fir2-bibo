@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "2-Tap FIR Filter Linearity and BIBO Stability in Lean 4"
+authors:
+  - family-names: "Kulanov"
+    given-names: "Vladimir"
+version: 1.0.0
+date-released: 2026-12-26
+license: Apache-2.0
+repository-code: "https://github.com/flakeman/signal-processing-fir2-bibo"
